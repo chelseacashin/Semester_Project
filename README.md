@@ -325,34 +325,40 @@ The application checks date ranges to make sure the start date is not after the 
 
 **AIStockComparator:** Uses the MarketAnalyzer class to calculate historical statistics for the selected stocks, then sends those statistics to the OpenAI API to generate a written comparison.
 
+
 ## Screenshots
 
 ### Code Running Program, Loading Files, and Searching a Stock
 
+<img width="377" height="705" alt="SS_1" src="https://github.com/user-attachments/assets/ed872c5a-5be5-4674-9d1c-fb1e1e1d53e7" />
 
 
 ### Code Running Stock Analysis
 
+<img width="482" height="872" alt="SS_2" src="https://github.com/user-attachments/assets/32b147a7-0b92-4d00-8645-8c6bb3065b62" />
 
 
 ### Code Running View Historical Data
 
+<img width="758" height="907" alt="SS_3" src="https://github.com/user-attachments/assets/40114934-7389-4d73-8a95-d67d43f1184d" />
 
 
 ### Code Running Watchlist
 
+<img width="495" height="892" alt="SS_4" src="https://github.com/user-attachments/assets/e9083cc8-5742-41fe-a0e6-569b4dd05e4a" />
 
 
 ### Code Running Stock Comparison
 
+<img width="547" height="838" alt="SS_5" src="https://github.com/user-attachments/assets/653208f3-5419-45aa-bede-dbd2f74e2a92" />
 
+### Code Running AI Stock Comparison and Results
 
-### Code Running Sorting and Filtering
+<img width="1478" height="733" alt="new_ss2" src="https://github.com/user-attachments/assets/62e5d5f5-2727-4b20-8e2f-b18d9303cfc0" />
 
+<img width="1717" height="817" alt="new_ss3" src="https://github.com/user-attachments/assets/10bf53f5-476b-476d-b920-f2de4c76b19e" />
 
+<img width="1721" height="345" alt="new_ss4" src="https://github.com/user-attachments/assets/fd02695a-a24e-436a-9485-040b123b19e2" />
 
-### Code Running AI Stock Comparison
+<img width="628" height="771" alt="new_ss1" src="https://github.com/user-attachments/assets/e0e93126-cd3b-43c9-98a9-1a8fff8f46b5" />
 
-
-
-### AI Stock Comparison Results
